@@ -1,0 +1,25 @@
+{
+  "name": "sprites4you",
+  "displayName": "Sprites4You",
+  "version": "1.1.0",
+  "description": "Generate game-ready 2D sprites, animation sheets, tilesets, textures, icons and UI with the hosted Sprites4You MCP server, plus five agent skills for game art workflows.",
+  "author": {
+    "name": "Sprites4You",
+    "url": "https://sprites4you.com"
+  },
+  "homepage": "https://sprites4you.com/mcp-server",
+  "keywords": [
+    "game-assets",
+    "sprites",
+    "sprite-sheet",
+    "pixel-art",
+    "godot",
+    "unity",
+    "mcp",
+    "game-dev"
+  ],
+  "documentationUrl": "https://sprites4you.com/docs/mcp",
+  "privacyPolicyUrl": "https://sprites4you.com/privacy",
+  "termsOfServiceUrl": "https://sprites4you.com/terms",
+  "icon": "./.claude-plugin/icon.png"
+}

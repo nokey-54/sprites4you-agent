@@ -1,0 +1,39 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "sprites4you",
+  "version": "1.1.0",
+  "displayName": "Sprites4You",
+  "description": "Generate game-ready 2D sprites, animation sheets, tilesets, textures, icons and UI with the hosted Sprites4You MCP server, plus five agent skills for game art workflows.",
+  "author": {
+    "name": "Sprites4You",
+    "url": "https://sprites4you.com"
+  },
+  "homepage": "https://sprites4you.com/mcp-server",
+  "privacyPolicyUrl": "https://sprites4you.com/privacy",
+  "termsOfServiceUrl": "https://sprites4you.com/terms",
+  "keywords": [
+    "game-assets",
+    "sprites",
+    "sprite-sheet",
+    "pixel-art",
+    "godot",
+    "unity",
+    "mcp",
+    "game-dev"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Sprites4You",
+        "shortDescription": "Game-ready 2D sprites and animations for your project",
+        "longDescription": "Generate game-ready 2D sprites, animation sheets, tilesets, textures, icons and UI with the hosted Sprites4You MCP server, plus five agent skills for game art workflows.",
+        "developerName": "Sprites4You",
+        "category": "Design",
+        "websiteURL": "https://sprites4you.com/mcp-server",
+        "privacyPolicyURL": "https://sprites4you.com/privacy",
+        "termsOfServiceURL": "https://sprites4you.com/terms",
+        "defaultPrompt": "Make a pixel-art knight with a 4-direction walk cycle for my game"
+      }
+    }
+  }
+}

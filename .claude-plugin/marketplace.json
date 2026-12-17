@@ -1,0 +1,14 @@
+{
+  "name": "sprites4you",
+  "owner": {
+    "name": "Sprites4You"
+  },
+  "description": "Generate game-ready 2D sprites, animation sheets, tilesets, textures, icons and UI with the hosted Sprites4You MCP server, plus five agent skills for game art workflows.",
+  "plugins": [
+    {
+      "name": "sprites4you",
+      "source": "./plugin",
+      "description": "Generate game-ready 2D sprites, animation sheets, tilesets, textures, icons and UI with the hosted Sprites4You MCP server, plus five agent skills for game art workflows."
+    }
+  ]
+}
