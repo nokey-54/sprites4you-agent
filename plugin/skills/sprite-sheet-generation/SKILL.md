@@ -21,8 +21,8 @@ Sign-in is OAuth (or an `s4y_live_` API key).
 3. Call `estimate_cost(kind="sheet")`, then
    `generate_animation(prompt, action=..., source_image_id=<character id>, size="2K", idempotency_key=...)`.
    `frames` may be 4, 8, 12 or 16; leave it out to use the action's default.
-4. Export: `get_export_urls(image_id=<sheet id>, target_engine=<engine>)`. Engines: godot, unity, phaser, cocos2d,
-   aseprite, rpgmaker. The links also include a horizontal strip PNG and an animated GIF preview.
+4. Export: `get_export_urls(image_id=<sheet id>, target_engine=<engine>)`. Engines: cocos2d, godot, phaser, unity, aseprite, rpgmaker, gamemaker, construct, gdevelop, defold, love2d, bevy, monogame, pygame, libgdx, roblox.
+   The links also include a horizontal strip PNG and an animated GIF preview.
 5. Download the Engine Pack ZIP and unzip it into the project's art folder.
 
 ## Credits
