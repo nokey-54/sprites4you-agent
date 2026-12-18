@@ -44,7 +44,7 @@ them with curl (or your HTTP tool) straight into the user's project, e.g.
 
 ## Quality tips
 
-- Quality tiers: `model="medium"` (default, every asset type at 1K), `"high"` (most precise, 2K) or `"fast"`
+- Quality tiers: `model="medium"` (default; single sprites at 1K, animation sheets and presets at their native size, sheets 2K), `"high"` (most precise, 2K) or `"fast"`
   (single sprites, props and icons, half price). Use `choose_image_model` (free) only to preview the tier and cost.
 - If a result misses the brief, call `optimize_prompt` once and regenerate with its prompt.
 - For several assets that must match, use the consistent-game-art skill first.
